@@ -1,0 +1,20 @@
+[
+  {
+    "id": "R1",
+    "customer": "Suki",
+    "shop": "hill",
+    "requested_class": "L1",
+    "use_from": "2026-12-18T09:00:00+08:00",
+    "use_to": "2026-12-18T16:00:00+08:00",
+    "deposit_cents": 50000
+  },
+  {
+    "id": "R2",
+    "customer": "Sol",
+    "shop": "valley",
+    "requested_class": "L2",
+    "use_from": "2026-12-18T10:00:00+08:00",
+    "use_to": "2026-12-18T16:00:00+08:00",
+    "deposit_cents": 45000
+  }
+]

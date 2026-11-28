@@ -1,0 +1,20 @@
+[
+  {
+    "id": "F1",
+    "booking": "R1",
+    "asset": "S01",
+    "cents": 12000
+  },
+  {
+    "id": "F2",
+    "booking": "R1",
+    "asset": "S02",
+    "cents": 18000
+  },
+  {
+    "id": "F3",
+    "booking": "R1",
+    "asset": "S03",
+    "cents": 20000
+  }
+]

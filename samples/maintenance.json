@@ -1,0 +1,9 @@
+[
+  {
+    "id": "M1",
+    "serial_from": "H-500",
+    "serial_to": "H-509",
+    "action": "inspect",
+    "notified_at": "2026-12-18T09:08:00+08:00"
+  }
+]

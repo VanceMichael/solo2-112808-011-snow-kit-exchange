@@ -1,0 +1,26 @@
+[
+  {
+    "id": "H1",
+    "booking": "R1",
+    "asset": "S01",
+    "shop": "station",
+    "state": "accepted",
+    "fact_at": "2026-12-18T08:41:00+08:00"
+  },
+  {
+    "id": "H2",
+    "booking": "R1",
+    "asset": "S02",
+    "shop": "hill",
+    "state": "prepared",
+    "fact_at": "2026-12-18T08:55:00+08:00"
+  },
+  {
+    "id": "H3",
+    "booking": "R1",
+    "asset": "S01",
+    "shop": "valley",
+    "state": "return_received",
+    "fact_at": "2026-12-18T10:42:00+08:00"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "P3",
+    "boot_class": "B44",
+    "binding_class": "T11",
+    "board_class": "L1"
+  },
+  {
+    "id": "P4",
+    "boot_class": "B44",
+    "binding_class": "T11",
+    "board_class": "L2"
+  }
+]

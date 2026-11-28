@@ -1,0 +1,44 @@
+[
+  {
+    "id": "S01",
+    "kind": "boot",
+    "serial": "F-155",
+    "class": "B44",
+    "shop": "station"
+  },
+  {
+    "id": "S02",
+    "kind": "binding",
+    "serial": "H-505",
+    "class": "T11",
+    "shop": "hill"
+  },
+  {
+    "id": "S03",
+    "kind": "board",
+    "serial": "J-816",
+    "class": "L1",
+    "shop": "hill"
+  },
+  {
+    "id": "S04",
+    "kind": "binding",
+    "serial": "H-507",
+    "class": "T11",
+    "shop": "valley"
+  },
+  {
+    "id": "S05",
+    "kind": "boot",
+    "serial": "F-157",
+    "class": "B44",
+    "shop": "valley"
+  },
+  {
+    "id": "S06",
+    "kind": "board",
+    "serial": "J-922",
+    "class": "L2",
+    "shop": "valley"
+  }
+]
