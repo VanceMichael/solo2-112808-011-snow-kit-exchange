@@ -40,5 +40,26 @@
     "serial": "J-922",
     "class": "L2",
     "shop": "valley"
+  },
+  {
+    "id": "S07",
+    "kind": "binding",
+    "serial": "H-533",
+    "class": "T11",
+    "shop": "valley"
+  },
+  {
+    "id": "S08",
+    "kind": "boot",
+    "serial": "F-243",
+    "class": "B46",
+    "shop": "valley"
+  },
+  {
+    "id": "S09",
+    "kind": "board",
+    "serial": "J-924",
+    "class": "L2",
+    "shop": "valley"
   }
 ]

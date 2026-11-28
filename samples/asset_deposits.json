@@ -16,5 +16,23 @@
     "booking": "R1",
     "asset": "S03",
     "cents": 20000
+  },
+  {
+    "id": "F4",
+    "booking": "R2",
+    "asset": "S05",
+    "cents": 10000
+  },
+  {
+    "id": "F5",
+    "booking": "R2",
+    "asset": "S07",
+    "cents": 15000
+  },
+  {
+    "id": "F6",
+    "booking": "R2",
+    "asset": "S06",
+    "cents": 20000
   }
 ]

@@ -27,3 +27,6 @@ equipment.serial 在每个厂牌内唯一，asset id 跨店唯一。pairing 的 
 - `closures` 包含 `id`、`shop`、`event`、`begin`、`end`。
 - `asset_deposits` 包含 `id`、`booking`、`asset`、`cents`。
 - `damage_reports` 包含 `id`、`asset`、`record_kind`、`reported_at`。
+
+`counter_offers` 来自柜台。entries 是本次报价涉及的单件编号，rent_cents 是该报价覆盖的剩余时段租金，state 为顾客答复。尚未回复的报价与顾客确认属于不同来源事实。
+- `counter_offers` 包含 `id`、`booking`、`entries`、`rent_cents`、`state`、`at`。

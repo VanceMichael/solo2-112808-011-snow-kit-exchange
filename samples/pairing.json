@@ -10,5 +10,11 @@
     "boot_class": "B44",
     "binding_class": "T11",
     "board_class": "L2"
+  },
+  {
+    "id": "P5",
+    "boot_class": "B46",
+    "binding_class": "T11",
+    "board_class": "L2"
   }
 ]

@@ -93,6 +93,13 @@ const references = [
     "",
     "equipment",
     "id"
+  ],
+  [
+    "counter_offers",
+    "booking",
+    "",
+    "booking",
+    "id"
   ]
 ];
 
@@ -110,6 +117,11 @@ test('来源中用于关联的记录编号可定位', () => {
   }
 });
 
-test('原始材料保留相关记录的关联或时点', () => {
+test('原始资料可按业务编号和时点交叉核对', () => {
   assert.ok(Date.parse(samples.maintenance.find((row) => row.id === 'M1').notified_at) > Date.parse(samples.handoffs.find((row) => row.id === 'H1').fact_at));
+  const offers = samples.counter_offers;
+  const shared = offers.map(({ entries }) => entries.split(',')).reduce((first, second) => first.filter((asset) => second.includes(asset)));
+  assert.deepEqual(shared, ['S07']);
+  assert.notEqual(offers[0].state, offers[1].state);
+  assert.equal(samples.asset_deposits.find(({ id }) => id === 'F5').asset, shared[0]);
 });
